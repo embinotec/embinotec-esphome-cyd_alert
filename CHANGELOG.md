@@ -1,4 +1,4 @@
-# embinotec esphome weatherstaion CHANGELOG
+# embinotec esphome cyd alert CHANGELOG
 
 All notable changes to this project/product will be documented in this file.
 
@@ -8,11 +8,7 @@ All notable changes to this project/product will be documented in this file.
 
 <!-- towncrier release notes start -->
 
-## [0.1.0](http://192.168.0.227:3080/heiko/embinotec-ir_blaster-programmer) - 2026-12-06
+## [0.1.0](https://github.com/embinotec/embinotec-esphome-cyd_alert) - 2026-12-06
 
 ### Added
 
-- Detecting new device
-- Finish detection
-- Readme
-- gitattributes
